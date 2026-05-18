@@ -2,5 +2,5 @@
 
 - step 1
 
-  - [x] check boxes
-  - [x] check boxes 2
+  - [x] check boxes 01
+  - [x] check boxes 02
