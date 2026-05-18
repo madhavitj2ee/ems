@@ -1,0 +1,33 @@
+users
+  |
+  | 1:1
+  |
+employees
+  |
+  | Many-to-One
+  |
+departments
+
+employees
+  |
+  | 1:M
+  |
+attendance
+
+employees
+  |
+  | 1:M
+  |
+leaves
+
+leave_types
+  |
+  | 1:M
+  |
+leaves
+
+employees
+  |
+  | 1:M
+  |
+payroll
